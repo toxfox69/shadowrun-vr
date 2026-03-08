@@ -1,0 +1,48 @@
+2026-03-08 14:55:07 INFO  (LoggingInitialization) Using log config file: jar:file:/opt/ghidra_11.3.1_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-03-08 14:55:07 INFO  (LoggingInitialization) Using log file: research/ghidra_analysis.log  
+2026-03-08 14:55:07 INFO  (Preferences) Loading user preferences: /root/.config/ghidra/ghidra_11.3.1_PUBLIC/preferences  
+2026-03-08 14:55:07 INFO  (ClassSearcher) Searching for classes...  
+2026-03-08 14:55:09 INFO  (ClassSearcher) Class search complete (2385 ms)  
+2026-03-08 14:55:10 INFO  (SSLContextInitializer) Initializing SSL Context  
+2026-03-08 14:55:10 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-03-08 14:55:10 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-03-08 14:55:10 INFO  (ApplicationTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-03-08 14:55:10 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: /var/tmp/root-ghidra/fscache2  
+2026-03-08 14:55:10 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-03-08 14:55:11 INFO  (AnalyzeHeadless) Headless startup complete (6071 ms)  
+2026-03-08 14:55:11 INFO  (ClassSearcher) Class searcher loaded 57 extension points (18 false positives)  
+2026-03-08 14:55:12 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/Jython/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra_11.3.1_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts  
+2026-03-08 14:55:12 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-03-08 14:55:12 INFO  (HeadlessAnalyzer) Creating project: /root/shadowrun-vr/ghidra_project/ShadowrunGenesis  
+2026-03-08 14:55:12 DEBUG (DefaultProjectManager) No tools found; Installing default tools  
+2026-03-08 14:55:12 DEBUG (DefaultProjectManager) 	no recent project directories found  
+2026-03-08 14:55:12 ERROR (HeadlessAnalyzer) Abort due to Headless analyzer error: Directory not found: /root/shadowrun-vr/ghidra_project java.io.FileNotFoundException: Directory not found: /root/shadowrun-vr/ghidra_project
+	at ghidra.framework.project.DefaultProjectManager.createProject(DefaultProjectManager.java:100)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:444)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:198)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:81)
+	at ghidra.Ghidra.main(Ghidra.java:54)
+ 

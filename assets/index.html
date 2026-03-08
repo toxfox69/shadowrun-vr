@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html><head><title>SHADOWRUN VR - Asset Extraction</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{background:#0a0a0a;color:#0f0;font-family:'Courier New',monospace;margin:0;padding:20px}
+h1{color:#0ff;text-align:center;font-size:28px;text-shadow:0 0 10px #0ff}
+h2{color:#ff0;border-bottom:1px solid #333;padding-bottom:5px;margin-top:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:15px;margin:20px 0}
+.card{background:#111;border:1px solid #333;border-radius:8px;overflow:hidden;transition:border-color 0.3s}
+.card:hover{border-color:#0ff}
+.card img{width:100%;height:auto;display:block;image-rendering:pixelated}
+.card .label{padding:8px 12px;font-size:12px;color:#888}
+.full img{width:100%;max-width:1024px;image-rendering:pixelated}
+.stats{background:#111;padding:15px;border-radius:8px;margin:10px 0;border:1px solid #333}
+.stats span{color:#0ff}
+a{color:#0f0}
+</style></head><body>
+<h1>SHADOWRUN VR — Asset Extraction Pipeline</h1>
+
+<div class="stats">
+<b>ROM:</b> Shadowrun (USA) — Sega Genesis 1994 — 2MB<br>
+<b>Status:</b> <span>VRAM extraction successful</span> — 2,036 decompressed tiles captured<br>
+<b>Ghidra:</b> 636 functions disassembled, 8,580 strings extracted<br>
+<b>Community:</b> Joshua sprite sheet (all animations) downloaded from The Spriters Resource
+</div>
+
+<h2>GAMEPLAY CAPTURES (Isometric World)</h2>
+<div class="grid">
+<div class="card"><img src="gameplay_isometric.png"><div class="label">Stoker's Coffin Motel — Isometric gameplay (HUD visible)</div></div>
+<div class="card"><img src="gameplay_exploration.png"><div class="label">Exploration — Phone booth, walls, doorways</div></div>
+<div class="card"><img src="character_select.png"><div class="label">Character Selection — Samurai / Decker / Gator Shaman</div></div>
+<div class="card"><img src="seattle_skyline.png"><div class="label">Intro Cutscene — Seattle Skyline (Space Needle)</div></div>
+<div class="card"><img src="downtown_seattle_map.png"><div class="label">Downtown Seattle — Overworld Map</div></div>
+<div class="card"><img src="character_stats.png"><div class="label">Character Stats — Joshua, Human Samurai</div></div>
+</div>
+
+<h2>TITLE / INTRO SCREENS</h2>
+<div class="grid">
+<div class="card"><img src="capture_08.png"><div class="label">SHADOWRUN Logo — Ram skull + circuit board</div></div>
+<div class="card"><img src="capture_09.png"><div class="label">Copyright Screen — FASA Corp / Sega 1994</div></div>
+<div class="card"><img src="screen_title.png"><div class="label">Intro — Shaman with lightning serpents</div></div>
+<div class="card"><img src="capture_move_Right.png"><div class="label">Start Menu — New Game / Load Game</div></div>
+</div>
+
+<h2>VRAM TILE DUMP (2,036 Decompressed Tiles)</h2>
+<p>Extracted from emulator save state during gameplay. Shows all tiles currently loaded in Genesis VRAM.</p>
+<div class="full"><img src="VRAM_gameplay_grayscale.png"></div>
+
+<h2>COMMUNITY SPRITE RIP</h2>
+<div class="grid">
+<div class="card"><img src="sprites/joshua_spriters_resource.png"><div class="label">Joshua — All animation frames (Spriters Resource)</div></div>
+</div>
+
+<h2>PIPELINE STATUS</h2>
+<div class="stats">
+✅ ROM loaded and verified (CRC32: 0xfbb92909)<br>
+✅ Genesis header parsed (BlueSky Software, M68000)<br>
+✅ Ghidra headless analysis complete (636 functions)<br>
+✅ Emulator gameplay capture working (mednafen + Xvfb)<br>
+✅ VRAM extraction from save states (2,036 tiles)<br>
+✅ Community sprite sheet downloaded (Joshua)<br>
+⬜ Palette extraction (CRAM from save state — in progress)<br>
+⬜ Full game area capture (all locations)<br>
+⬜ Tilemap reconstruction (tile layout per area)<br>
+⬜ Sprite → 3D model conversion<br>
+⬜ VR runtime (WebXR or Godot + OpenXR)<br>
+</div>
+
+</body></html>
